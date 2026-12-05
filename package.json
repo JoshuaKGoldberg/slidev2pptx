@@ -61,7 +61,7 @@
 		"@slidev/cli": "53.1.0",
 		"@slidev/client": "53.2.0",
 		"@slidev/parser": "53.2.0",
-		"@slidev/types": "53.1.0",
+		"@slidev/types": "53.2.1",
 		"@types/css-tree": "3.2.0",
 		"@types/fontkit": "2.0.8",
 		"@types/node": "26.6.2",
