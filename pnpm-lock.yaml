@@ -236,7 +236,7 @@ importers:
         version: 9.0.0
       '@release-it/conventional-changelog':
         specifier: 12.0.0
-        version: 12.0.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)(release-it@21.2.0(@types/node@26.6.2)(magicast@0.5.5))
+        version: 12.0.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)(release-it@21.3.0(@types/node@26.6.2)(magicast@0.5.5))
       '@slidev/cli':
         specifier: 53.1.0
         version: 53.1.0(@nuxt/kit@3.21.11(magicast@0.5.5))(@oxc-project/types@0.156.0)(@types/markdown-it@14.2.0)(@types/node@26.6.2)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.3.8(@types/node@26.6.2)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.45)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@14.3.3)(oxc-parser@0.153.0)(playwright-chromium@1.66.0)(postcss@8.5.32)(rolldown@1.2.19)(srvx@1.0.8)
@@ -340,8 +340,8 @@ importers:
         specifier: 0.20.0
         version: 0.20.0(prettier@3.10.1)
       release-it:
-        specifier: 21.2.0
-        version: 21.2.0(@types/node@26.6.2)(magicast@0.5.5)
+        specifier: 21.3.0
+        version: 21.3.0(@types/node@26.6.2)(magicast@0.5.5)
       tsdown:
         specifier: 0.23.0
         version: 0.23.0(@vue/language-core@3.3.14)(oxc-resolver@11.25.0)(typescript@5.9.3)
@@ -5045,8 +5045,8 @@ packages:
     resolution: {integrity: sha512-sZuz1dYW/ZsfG17WSAG7eS85r5a0dDsvg+7BiiYR5o6lKCAtUrEwdmRmaGF6rwVj3LcmAeYkOWKEPlbPzN3Y3A==}
     engines: {node: ^12.0.0 || ^14.0.0 || >=16.0.0}
 
-  release-it@21.2.0:
-    resolution: {integrity: sha512-3VQ4bfHm89eG1dFtlfITE065w2VXysJ7dtMaYvrghV91nG+blpDHWSLx+lcAbY0eQ1pVwy9hRtbShNWhbTv4ow==}
+  release-it@21.3.0:
+    resolution: {integrity: sha512-VxZgLND3X79Hdwpf7IOayKJJO7QYEAcxdFoi3cLeG5x3gLSf6V/wh8XGmg3TQp0eBsBI94uwNmp46svSHFl52g==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
@@ -7161,7 +7161,7 @@ snapshots:
     dependencies:
       quansync: 1.0.0
 
-  '@release-it/conventional-changelog@12.0.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)(release-it@21.2.0(@types/node@26.6.2)(magicast@0.5.5))':
+  '@release-it/conventional-changelog@12.0.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)(release-it@21.3.0(@types/node@26.6.2)(magicast@0.5.5))':
     dependencies:
       '@conventional-changelog/git-client': 3.2.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)
       concat-stream: 2.0.0
@@ -7169,7 +7169,7 @@ snapshots:
       conventional-changelog-angular: 9.4.0
       conventional-changelog-conventionalcommits: 10.4.1
       conventional-recommended-bump: 12.1.1
-      release-it: 21.2.0(@types/node@26.6.2)(magicast@0.5.5)
+      release-it: 21.3.0(@types/node@26.6.2)(magicast@0.5.5)
       semver: 7.8.6
     transitivePeerDependencies:
       - conventional-commits-filter
@@ -11678,7 +11678,7 @@ snapshots:
       '@eslint-community/regexpp': 4.12.3
       refa: 0.12.1
 
-  release-it@21.2.0(@types/node@26.6.2)(magicast@0.5.5):
+  release-it@21.3.0(@types/node@26.6.2)(magicast@0.5.5):
     dependencies:
       '@inquirer/prompts': 8.8.2(@types/node@26.6.2)
       '@octokit/rest': 22.0.1
