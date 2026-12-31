@@ -337,8 +337,8 @@ importers:
         specifier: 0.2.4
         version: 0.2.4(prettier@3.10.1)
       prettier-plugin-sh:
-        specifier: 0.20.0
-        version: 0.20.0(prettier@3.10.1)
+        specifier: 0.21.0
+        version: 0.21.0(prettier@3.10.1)
       release-it:
         specifier: 21.3.0
         version: 21.3.0(@types/node@26.6.2)(magicast@0.5.5)
@@ -4926,9 +4926,9 @@ packages:
     peerDependencies:
       prettier: ^3
 
-  prettier-plugin-sh@0.20.0:
-    resolution: {integrity: sha512-z2LxwlQWP5qon1d16tAWjIKuMNeEiT6CjkG4lCBAxnRS0SmDkw2463wVxNGlbnpDfq0OTcB77T3bI91uTv9xmA==}
-    engines: {node: '>=16.0.0'}
+  prettier-plugin-sh@0.21.0:
+    resolution: {integrity: sha512-2z4SZ3Per2sxKs3sdK35GVodQbb/RGOQHm7HfBUWCFJbdTIBmm2+ViYJ/qkjGS2v8Zpk3G/ErlPUqYsDHdkquA==}
+    engines: {node: '>=18.0.0'}
     peerDependencies:
       prettier: ^3.6.0
 
@@ -5162,9 +5162,9 @@ packages:
   setimmediate@1.0.5:
     resolution: {integrity: sha512-MATJdZp8sLqDl/68LfQmbP8zKPLQNV6BIZoIgrscFDQ+RsvK/BxeDQOgyxKKoh0y/8h3BqVFnCqQ/gd+reiIXA==}
 
-  sh-syntax@0.7.0:
-    resolution: {integrity: sha512-sgMyAxpHiGgAaNg+gD3ad41vha24CzIjjghD4mdiON1lUafZPLJNYknyjcXmU4geilPstd69zCKkpccY0YvajA==}
-    engines: {node: '>=16.0.0'}
+  sh-syntax@0.8.8:
+    resolution: {integrity: sha512-TfEE57ShRjwJO4BH/HYgrWJ+N1il+Hoe9y1eZdyKxrPAYI4CsDF0nJF1C+JgeMOOvkSxegmZ/WwoJD6pz8yGig==}
+    engines: {node: '>=18.0.0'}
 
   shebang-command@2.0.0:
     resolution: {integrity: sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA==}
@@ -11557,11 +11557,11 @@ snapshots:
       prettier: 3.10.1
       sentences-per-line: 0.5.6
 
-  prettier-plugin-sh@0.20.0(prettier@3.10.1):
+  prettier-plugin-sh@0.21.0(prettier@3.10.1):
     dependencies:
       '@reteps/dockerfmt': 0.5.4
       prettier: 3.10.1
-      sh-syntax: 0.7.0
+      sh-syntax: 0.8.8
 
   prettier@3.10.1: {}
 
@@ -11805,7 +11805,7 @@ snapshots:
 
   setimmediate@1.0.5: {}
 
-  sh-syntax@0.7.0: {}
+  sh-syntax@0.8.8: {}
 
   shebang-command@2.0.0:
     dependencies:
