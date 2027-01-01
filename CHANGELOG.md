@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.1](https://github.com/JoshuaKGoldberg/slidev2pptx/compare/0.1.0...0.1.1) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** update dependency @slidev/parser to v54 ([#95](https://github.com/JoshuaKGoldberg/slidev2pptx/issues/95)) ([611e568](https://github.com/JoshuaKGoldberg/slidev2pptx/commit/611e5681f6579afb9b3e46ed2b467b78100d8b9a)), references [#8203](https://github.com/JoshuaKGoldberg/slidev2pptx/issues/8203)
+
 ## 0.1.0 (2026-11-15)
 
 ### Features

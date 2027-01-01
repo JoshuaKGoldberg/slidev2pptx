@@ -1,6 +1,6 @@
 {
 	"name": "slidev2pptx",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Builds native, editable PowerPoint files from Slidev decks. 🛝",
 	"keywords": [
 		"powerpoint",
