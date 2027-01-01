@@ -61,7 +61,7 @@
 		"@slidev/cli": "53.1.0",
 		"@slidev/client": "53.3.1",
 		"@slidev/parser": "54.0.0",
-		"@slidev/types": "53.1.0",
+		"@slidev/types": "54.0.0",
 		"@types/css-tree": "3.2.0",
 		"@types/fontkit": "2.0.8",
 		"@types/node": "26.6.2",
@@ -105,7 +105,7 @@
 		"@slidev/cli": "^53.1.0",
 		"@slidev/client": "^53.1.0",
 		"@slidev/parser": "^54.0.0",
-		"@slidev/types": "^53.1.0",
+		"@slidev/types": "^54.0.0",
 		"vue": "^3.5.0"
 	},
 	"packageManager": "pnpm@12.31.0",
